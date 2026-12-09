@@ -16,3 +16,6 @@ Group Member
 - The user can pin the application on top of the screen to facilitate the user dragging the audio file(s) easily.
 - The user can listen to the input file preview before the conversion by clicking the audio file list when the edit mode is not active, ensuring the selected audio is not mistakenly chosen.
 - The user can remove the unwanted audio file(s) from the file list by enabling the edit mode and clicking the unwanted audio file inside the list.
+
+# Preview Screenshot
+<img width="850" height="572" alt="image" src="https://github.com/user-attachments/assets/e61a8a27-db92-4632-ade7-787e3e9ae2a3" />
